@@ -1,4 +1,4 @@
-const UPSTREAM = "https://rockytraffic.serveousercontent.com";
+const UPSTREAM = "http://h116807211.temp.swtest.ru";
 
 export default async (request) => {
   const incoming = new URL(request.url);
